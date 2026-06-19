@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contato — Portifólio</title>
+    <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+
+    <div class="page-contact">
+
+        <!-- CABEÇALHO (reutilizado do styles.css) -->
+        <header class="header">
+            <a href="index.html" class="logo">
+                <svg class="logo-icon" viewBox="0 0 50 55" fill="none" xmlns="http://www.w3.org/2000/svg">
+                    <path d="M25 3 L47 15 L47 41 L25 53 L3 41 L3 15 Z"
+                          stroke="#445964" stroke-width="2.5" fill="none"/>
+                    <text x="25" y="32" font-family="monospace" font-size="14"
+                          fill="#445964" text-anchor="middle" font-weight="bold">&gt;_</text>
+                </svg>
+                <span class="logo-nome">Emily Teixeira</span>
+            </a>
+
+            <nav class="nav">
+                <a href="sobre.html">Sobre Mim</a>
+                <a href="contato.html">Contato</a>
+            </nav>
+        </header>
+
+        <!-- CONTEÚDO PRINCIPAL -->
+        <main class="main-contact">
+
+            <h1 class="contact-titulo">Entre em Contato</h1>
+            <p class="contact-subtitulo">Vamos conversar! Preencha o formulário abaixo.</p>
+
+            <!-- Formulário de contato -->
+            <form class="contact-form" action="#" method="POST">
+
+                <div class="form-group">
+                    <label for="nome">Nome</label>
+                    <input type="text" id="nome" name="nome" placeholder="Seu nome completo">
+                </div>
+
+                <div class="form-group">
+                    <label for="email">E-mail</label>
+                    <input type="email" id="email" name="email" placeholder="seu@email.com">
+                </div>
+
+                <div class="form-group">
+                    <label for="assunto">Assunto</label>
+                    <input type="text" id="assunto" name="assunto" placeholder="Assunto da mensagem">
+                </div>
+
+                <div class="form-group">
+                    <label for="mensagem">Mensagem</label>
+                    <textarea id="mensagem" name="mensagem" placeholder="Escreva sua mensagem aqui..."></textarea>
+                </div>
+
+                <button type="submit" class="btn btn-enviar">Enviar mensagem</button>
+
+            </form>
+
+        </main>
+
+        <footer class="footer">
+            &copy; 2026 Emily Teixeira — IFPA Campus Marabá Industrial
+        </footer>
+
+    </div>
+
+</body>
+</html>

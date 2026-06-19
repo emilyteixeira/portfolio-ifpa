@@ -1,0 +1,470 @@
+@import url('https://fonts.googleapis.com/css2?family=Roboto:wght@400;500;900&display=swap');
+
+/* ===========================
+   VARIÁVEIS E RESET
+   =========================== */
+:root {
+    --bg: #f5f5f5;
+    --primary: #445964;
+    --dark: #263238;
+    --white: #ffffff;
+    --accent: #e07b39;
+    --border-light: #c5ced2;
+    /* Margem lateral proporcional ao Figma (251/1920 ≈ 13%) */
+    --margin-lateral: 13%;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background-color: var(--bg);
+    font-family: 'Roboto', sans-serif;
+    color: var(--primary);
+    min-height: 100vh;
+}
+
+/* ===========================
+   HEADER — REUTILIZADO NAS 3 PÁGINAS
+   =========================== */
+.header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 16px var(--margin-lateral);
+}
+
+.logo {
+    display: flex;
+    align-items: center;
+    gap: 14px;
+    text-decoration: none;
+    color: var(--primary);
+    flex-shrink: 0;
+}
+
+.logo-icon {
+    width: 50px;
+    height: 55px;
+    flex-shrink: 0;
+}
+
+.logo-nome {
+    font-size: 26px;
+    font-weight: 500;
+    color: var(--primary);
+    white-space: nowrap;
+}
+
+/* NAV — REUTILIZADO NAS 3 PÁGINAS */
+.nav {
+    display: flex;
+    gap: 32px;
+}
+
+.nav a {
+    color: var(--primary);
+    text-decoration: none;
+    font-size: 16px;
+    font-weight: 500;
+    white-space: nowrap;
+    transition: opacity 0.2s;
+}
+
+.nav a:hover {
+    opacity: 0.6;
+}
+
+/* ===========================
+   BOTÃO — REUTILIZADO NAS 3 PÁGINAS
+   =========================== */
+.btn {
+    display: inline-block;
+    background-color: var(--dark);
+    color: var(--white);
+    text-decoration: none;
+    font-family: 'Roboto', sans-serif;
+    font-size: 20px;
+    font-weight: 500;
+    border-radius: 33px;
+    width: 310px;
+    height: 65px;
+    line-height: 65px;
+    text-align: center;
+    transition: opacity 0.2s;
+    cursor: pointer;
+    border: none;
+    white-space: nowrap;
+}
+
+.btn:hover {
+    opacity: 0.85;
+}
+
+/* ===========================
+   ÍCONES SOCIAIS — PÁGINA 1
+   =========================== */
+.social-links {
+    display: flex;
+    gap: 26px;
+    margin-top: 60px;
+}
+
+.social-link {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-decoration: none;
+    transition: opacity 0.2s;
+    width: 40px;
+    height: 40px;
+}
+
+.social-link:hover {
+    opacity: 0.6;
+}
+
+.social-link svg {
+    width: 40px;
+    height: 40px;
+    fill: var(--primary);
+}
+
+/* ===========================
+   PÁGINA 1 — HOME
+   =========================== */
+.page-home {
+    height: 100vh;
+    display: flex;
+    flex-direction: column;
+    overflow: hidden;
+}
+
+.main-home {
+    flex: 1;
+    display: flex;
+    align-items: stretch;
+    overflow: hidden;
+}
+
+/* Coluna esquerda: texto + botão + redes sociais */
+.left-content {
+    flex: 0 0 50%;
+    padding-left: var(--margin-lateral);
+    padding-top: 40px;
+    padding-bottom: 40px;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+}
+
+.texto-principal {
+    display: flex;
+    flex-direction: column;
+}
+
+/* "Olá," — Roboto Medium 24px — cor primária */
+.saudacao {
+    font-size: 24px;
+    font-weight: 500;
+    margin-bottom: 10px;
+}
+
+/* "EU SOU UM PROGRAMADOR" — Roboto Black 72px */
+.titulo {
+    font-size: clamp(40px, 3.75vw, 72px);
+    font-weight: 900;
+    line-height: 1.08;
+    text-transform: uppercase;
+    margin-bottom: 20px;
+}
+
+/* "Seja bem-vindo..." — Roboto Medium 24px */
+.subtitulo {
+    font-size: 24px;
+    font-weight: 500;
+}
+
+.acoes {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+}
+
+/* ===========================
+   ILUSTRAÇÃO — 5 IMAGENS (PÁGINA 1)
+   =========================== */
+.right-content {
+    flex: 1;
+    position: relative;
+    overflow: hidden;
+}
+
+.illustration {
+    position: relative;
+    width: 100%;
+    height: 100%;
+}
+
+/* Imagem 1 — ilustração principal do programador */
+.img-principal {
+    width: 100%;
+    height: 100%;
+    object-fit: contain;
+    object-position: bottom center;
+    display: block;
+}
+
+/* Imagens 2-5 — badges de tecnologia flutuantes */
+.img-badge {
+    position: absolute;
+    border-radius: 10px;
+    background-color: var(--white);
+    box-shadow: 0 4px 20px rgba(0, 0, 0, 0.1);
+    padding: 10px 16px;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    font-family: 'Roboto', sans-serif;
+    font-weight: 700;
+    font-size: 15px;
+    color: var(--dark);
+}
+
+.img-badge img {
+    width: 32px;
+    height: 32px;
+    object-fit: contain;
+}
+
+/* Posicionamento dos badges — proporcionais ao Figma */
+.badge-python {
+    top: 10%;
+    left: 3%;
+}
+
+.badge-css {
+    top: 6%;
+    right: 6%;
+}
+
+.badge-html {
+    bottom: 22%;
+    right: 3%;
+}
+
+.badge-javascript {
+    bottom: 35%;
+    left: 5%;
+}
+
+.badge-java {
+    top: 38%;
+    left: 38%;
+}
+
+/* ===========================
+   PÁGINA 2 — SOBRE MIM
+   =========================== */
+.page-about {
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+}
+
+.main-about {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding: 20px var(--margin-lateral) 60px;
+}
+
+/* Foto de perfil circular */
+.foto-perfil {
+    width: 100px;
+    height: 100px;
+    border-radius: 50%;
+    object-fit: cover;
+    margin-bottom: 36px;
+    background-color: var(--border-light);
+    border: 3px solid var(--border-light);
+}
+
+/* "Nome Sobrenome" — dois pesos diferentes */
+.nome-completo {
+    font-size: clamp(36px, 3.3vw, 64px);
+    font-weight: 900;
+    text-align: center;
+    margin-bottom: 24px;
+    line-height: 1.1;
+}
+
+.nome-light {
+    font-weight: 400;
+    color: var(--primary);
+}
+
+.nome-bold {
+    font-weight: 900;
+    color: var(--dark);
+}
+
+/* Bio */
+.bio {
+    font-size: 20px;
+    font-weight: 400;
+    text-align: center;
+    max-width: 860px;
+    line-height: 1.7;
+    margin-bottom: 60px;
+    color: var(--primary);
+}
+
+/* Labels de tecnologias */
+.tecnologias-label {
+    font-size: 20px;
+    font-weight: 400;
+    text-align: center;
+    margin-bottom: 8px;
+    color: var(--primary);
+}
+
+.tecnologias-titulo {
+    font-size: clamp(22px, 1.7vw, 32px);
+    text-align: center;
+    margin-bottom: 44px;
+}
+
+.atualmente {
+    color: var(--accent);
+    font-weight: 400;
+}
+
+.desenvolvendo {
+    font-weight: 900;
+    color: var(--dark);
+}
+
+/* Grade de skills */
+.skills-grid {
+    display: flex;
+    gap: 80px;
+    justify-content: center;
+    align-items: flex-start;
+}
+
+.skill-item {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 14px;
+}
+
+.skill-nome {
+    font-size: 32px;
+    font-weight: 900;
+    color: var(--primary);
+}
+
+.skill-hexagons {
+    display: flex;
+    gap: 6px;
+    align-items: center;
+}
+
+.skill-hexagons svg {
+    width: 32px;
+    height: 32px;
+}
+
+/* ===========================
+   PÁGINA 3 — CONTATO
+   =========================== */
+.page-contact {
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+}
+
+.main-contact {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    padding: 60px var(--margin-lateral);
+}
+
+.contact-titulo {
+    font-size: clamp(36px, 3vw, 56px);
+    font-weight: 900;
+    text-align: center;
+    margin-bottom: 12px;
+    color: var(--primary);
+}
+
+.contact-subtitulo {
+    font-size: 22px;
+    font-weight: 400;
+    text-align: center;
+    margin-bottom: 48px;
+    color: var(--primary);
+}
+
+.contact-form {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    width: 100%;
+    max-width: 600px;
+}
+
+.form-group {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+}
+
+.form-group label {
+    font-size: 16px;
+    font-weight: 500;
+    color: var(--primary);
+}
+
+.form-group input,
+.form-group textarea {
+    font-family: 'Roboto', sans-serif;
+    font-size: 16px;
+    padding: 14px 20px;
+    border: 2px solid var(--border-light);
+    border-radius: 10px;
+    background-color: var(--white);
+    color: var(--dark);
+    outline: none;
+    transition: border-color 0.2s;
+}
+
+.form-group input:focus,
+.form-group textarea:focus {
+    border-color: var(--primary);
+}
+
+.form-group textarea {
+    resize: vertical;
+    min-height: 140px;
+}
+
+/* ===========================
+   RODAPÉ — REUTILIZADO NAS 3 PÁGINAS
+   =========================== */
+.footer {
+    text-align: center;
+    padding: 20px;
+    font-size: 14px;
+    color: var(--primary);
+    opacity: 0.6;
+}
